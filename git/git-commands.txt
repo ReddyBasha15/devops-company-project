@@ -1,0 +1,13 @@
+git init
+git status
+git add
+git commit
+git log
+git push
+git pull
+git clone
+git branch
+git merge
+git stash
+git revert
+git tag
